@@ -1,1 +1,48 @@
-*WIP*
+The SlimeHUD API allows addon creators to add custom text for their blocks when looked at.
+
+## Including SlimeHUD in your addon
+
+The following should go into your addon's `pom.xml` under `<dependencies>`
+
+```xml
+<dependency>
+    <groupId>io.github.schntgaispock</groupId>
+    <artifactId>SlimeHUD</artifactId>
+    <version>1.2.0</version>
+    <scope>provided</scope>
+</dependency>
+```
+
+1.2.0 is the minimum required version.  
+Make sure to also add SlimeHUD as a softdepend in `plugin.yml`
+
+```yml
+softdepend:
+- SlimeHUD
+```
+
+## Registering custom text
+
+First, make sure SlimeHUD exists on the server, and that it is a high enough version.
+
+```java
+if (Plugin.getServer().getPluginManager().isPluginEnabled("SlimeHUD")) {
+    try {
+        // Setup goes here
+    } catch (NoClassDefFoundError e) {
+        // Version too old
+    }
+}
+```
+
+To register custom text, call `SlimeHUD.getHudController().registerCustomHandler()`.
+
+For example:
+
+```java
+SlimeHUD.getHudController().registerCustomHandler(FireCake.class, (HudRequest request) -> {
+    return "&7| &4HOT!";
+});
+```
+
+The `HudRequest` comes with extra information that you can use: the `SlimefunItem` being looked at, the `Location` of the block, and the `Player` looking at it.
