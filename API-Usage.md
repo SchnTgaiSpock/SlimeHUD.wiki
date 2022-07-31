@@ -46,3 +46,25 @@ SlimeHUD.getHudController().registerCustomHandler(FireCake.class, (HudRequest re
 ```
 
 The `HudRequest` comes with extra information that you can use: the `SlimefunItem` being looked at, the `Location` of the block, and the `Player` looking at it.
+
+## Formatting custom text
+
+SlimeHUD provides `HudBuilder`, similar to Slimefun's `LoreBuilder`, to help format text before sending it to the HUD. Usage is optional.
+
+### Progress bars
+
+`HudBuilder.getProgressBar()` will return a colored progress bar
+
+### Formatted numbers
+
+`HudBuilder` provides two ways of formatting numbers.  
+
+- `getAbbreviatedNumber()`:
+  - `123` -> `123`
+  - `45678` -> `45.67K`
+  - `9012345` -> `9.01M`
+
+- `getCommaNumber()`:
+  - `123` -> `123`
+  - `45678` -> `45,678`
+  - `9012345` -> `9,012,345`
