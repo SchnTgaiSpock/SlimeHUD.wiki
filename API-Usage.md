@@ -49,7 +49,7 @@ The `HudRequest` comes with extra information that you can use: the `SlimefunIte
 
 ## Formatting custom text
 
-SlimeHUD provides `HudBuilder`, similar to Slimefun's `LoreBuilder`, to help format text before sending it to the HUD. Usage is optional.
+From version 1.2.1 and onward, SlimeHUD provides `HudBuilder`, similar to Slimefun's `LoreBuilder`, to help format text before sending it to the HUD. Usage is optional.
 
 ### Progress bars
 
