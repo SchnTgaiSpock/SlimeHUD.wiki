@@ -15,6 +15,7 @@ The following should go into your addon's `pom.xml` under `<dependencies>`
     <scope>provided</scope>
 </dependency>
 ``` 
+1.2.0 is the minimum required version.  
 Make sure to also add SlimeHUD as a softdepend in `plugin.yml`
 
 ```yml
