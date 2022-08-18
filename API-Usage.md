@@ -9,7 +9,7 @@ The following should go into your addon's `pom.xml` under `<dependencies>`
 
 ```xml
 <dependency>
-    <groupId>io.github.schntgaispock</groupId>
+    <groupId>com.github.schntgaispock</groupId>
     <artifactId>SlimeHUD</artifactId>
     <version>VERSION</version>
     <scope>provided</scope>
