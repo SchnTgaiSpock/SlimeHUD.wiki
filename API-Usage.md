@@ -2,18 +2,19 @@ The SlimeHUD API allows addon creators to add custom text for their blocks when 
 
 ## Including SlimeHUD in your addon
 
+Latest Version:  
+[![](https://jitpack.io/v/SchnTgaiSpock/SlimeHUD.svg)](https://jitpack.io/#SchnTgaiSpock/SlimeHUD)
+
 The following should go into your addon's `pom.xml` under `<dependencies>`
 
 ```xml
 <dependency>
     <groupId>io.github.schntgaispock</groupId>
     <artifactId>SlimeHUD</artifactId>
-    <version>1.2.0</version>
+    <version>VERSION</version>
     <scope>provided</scope>
 </dependency>
-```
-
-1.2.0 is the minimum required version.  
+``` 
 Make sure to also add SlimeHUD as a softdepend in `plugin.yml`
 
 ```yml
@@ -49,7 +50,7 @@ The `HudRequest` comes with extra information that you can use: the `SlimefunIte
 
 ## Formatting custom text
 
-From version 1.2.1 and onward, SlimeHUD provides `HudBuilder`, similar to Slimefun's `LoreBuilder`, to help format text before sending it to the HUD. Usage is optional.
+SlimeHUD provides `HudBuilder`, similar to Slimefun's `LoreBuilder`, to help format text before sending it to the HUD. Usage is optional.
 
 ### Progress bars
 
